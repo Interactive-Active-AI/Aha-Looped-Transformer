@@ -1,0 +1,22 @@
+id: looptransx
+name: LoopTransX
+title: "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs"
+arxiv: "2612.08874"
+published: 2026-12-05
+authors:
+  - Taehwan Park
+  - Joonha Park
+  - Jaeyun Shim
+  - Seonjin Na
+  - Taesik Gong
+group: full
+topics:
+  - efficiency
+summary: A mobile decoder retrieves old tokens and intermediate predictions to propose several tokens at once. Remaining loops for confident tokens are deferred and later grouped by depth so the NPU can process similar work together.
+diagram: Retrieve draft tokens → defer confident work → verify at matched depths
+depth: Dynamic scheduling with full target verification
+kv: Groups work by loop depth to reduce the cost of distinct cache reads
+notes: Tests on two smartphones, three models and four benchmarks give identical output sequences. The reported 3.30–5.72× speedups use ordinary autoregressive decoding as the baseline.
+code: ""
+weights: ""
+verified: 2026-12-08

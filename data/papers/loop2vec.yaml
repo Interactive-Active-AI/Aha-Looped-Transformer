@@ -1,0 +1,23 @@
+id: loop2vec
+name: Loop2Vec
+title: "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers"
+arxiv: "2612.07682"
+published: 2026-12-04
+authors:
+  - Jakob Sturm
+  - Altin Azizi
+  - Andre Luckow
+  - Georg Groh
+group: core
+topics:
+  - reasoning
+  - post-training
+  - efficiency
+summary: Contrastive training turns a depth-recurrent language model into a retriever. An optional distillation objective maps steps from a reasoning trace onto successive passes before the final embedding is read.
+diagram: Query or document → recurrent passes → retrieval embedding
+depth: Fixed-depth embeddings and ablations over loop counts
+kv: See paper
+notes: On BRIGHT, the converted Ouro-1.4B reaches comparable scores to 4B and 8B LaSER with lower GPU memory. Its measured throughput is 8–33% lower in that comparison.
+code: ""
+weights: ""
+verified: 2026-12-08

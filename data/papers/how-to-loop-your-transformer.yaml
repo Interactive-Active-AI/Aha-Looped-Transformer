@@ -1,0 +1,27 @@
+id: how-to-loop-your-transformer
+name: How to Loop Your Transformer
+title: "How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference"
+arxiv: "2610.40325"
+published: 2026-10-29
+authors:
+  - Chanakya Ekbote
+  - Artidoro Pagnoni
+  - Devendra Singh Sachan
+  - Shruti Bhosale
+  - Mike Lewis
+  - Maryam Fazel-Zarandi
+  - Shashank Rajput
+  - Sujan Kumar Gonugondla
+group: core
+topics:
+  - architecture
+  - training
+  - efficiency
+summary: A controlled study varies where to loop, how many times, and what each pass receives. It also tests loop-specific low-rank adapters and a parallel variant that normalizes current-token and previous-token signals separately.
+diagram: Full stack or middle block × R → compare quality and cost
+depth: Up to 32 passes in the training sweep
+kv: The parallel-loop experiments include first-loop KV sharing
+notes: Full-stack loops generally give the best quality at fixed parameter count. Middle-block loops give a better return under the paper’s training-FLOP constraint.
+code: ""
+weights: ""
+verified: 2026-12-08

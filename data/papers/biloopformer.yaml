@@ -1,0 +1,19 @@
+id: biloopformer
+name: BiLoopFormer
+title: "BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision"
+arxiv: "2612.03102"
+published: 2026-12-02
+authors:
+  - Zhuoran Zheng
+group: full
+topics:
+  - architecture
+  - multimodal
+summary: A vision Transformer runs a tied stack forward with a prefix mask and in reverse block order with a suffix mask. Concatenating the two pooled states gives the readout access to context from both directions.
+diagram: Shared stack with prefix mask → reverse shared blocks with suffix mask → pool both
+depth: Two masked directional sweeps over tied blocks
+kv: See paper
+notes: The experiments compare classification, restoration and segmentation. At matched FLOPs the design uses fewer parameters than the ViT control, while convolutional baselines remain strong on accuracy.
+code: ""
+weights: ""
+verified: 2026-12-08

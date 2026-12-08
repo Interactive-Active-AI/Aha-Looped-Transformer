@@ -1,0 +1,24 @@
+id: ced-loop
+name: CED-Loop
+title: "CED-Loop: Depth Looping for Memory-Bound Decoder Inference"
+arxiv: "2612.07005"
+published: 2026-12-04
+authors:
+  - Xinyu Nan
+  - Zinan Wang
+  - He Huang
+  - Zhiyuan Lin
+  - Zhenzhe Sun
+  - Peng Geng
+group: core
+topics:
+  - architecture
+  - efficiency
+summary: A causal encoder supplies a single global KV projection to a decoder with fewer physical blocks. Repeated decoder visits have their own normalization and residual scaling, preserving logical depth while reducing the number of distinct weights read during decoding.
+diagram: Causal encoder → global memory → repeated decoder blocks
+depth: Fixed repeats preserve the baseline’s logical depth and per-token FLOPs
+kv: One global cache plus bounded local windows, independent of the repeat count
+notes: The design targets memory-bound decoding in a disaggregated prefill/decode system. Its parameter savings come from tying decoder weights.
+code: ""
+weights: ""
+verified: 2026-12-08

@@ -1,0 +1,20 @@
+id: no-free-loop
+name: There Is No Free Loop
+title: "There Is No Free Loop: When Does Looping a Trained Model Pay for Its Inference Compute?"
+arxiv: "2610.42030"
+published: 2026-10-30
+authors:
+  - Rhea Sanjay Sukthanker
+  - Pashmina Cameron
+group: core
+topics:
+  - post-training
+  - efficiency
+summary: The authors insert a repeated layer segment into pretrained Qwen models and ask what else could be done with the same inference compute. They compare quality at both equal parameters and equal inference FLOPs.
+diagram: Pretrained stack → replay a layer segment → compare inference budgets
+depth: A chosen segment of pretrained layers is repeated
+kv: See paper
+notes: Only the tested 0.8B model beats both controls. At 4B and 9B, the same model trained without the added loop already matches or exceeds it.
+code: ""
+weights: ""
+verified: 2026-12-08

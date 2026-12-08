@@ -1,0 +1,29 @@
+id: recurloop
+name: Recurloop Transformer
+title: "Recurloop Transformer: Superposition Across Depth and Tokens"
+arxiv: "2612.03907"
+published: 2026-12-02
+authors:
+  - Wenjun Feng
+  - Yifei Shen
+  - Hao Liu
+  - Jinbo Sun
+  - Haoxiang Guan
+  - Guang Liang
+  - Xiaoqian Cheng
+  - Zhouchen Lin
+  - Bin Shao
+  - Jiyan He
+group: core
+topics:
+  - architecture
+  - training
+  - reasoning
+summary: Recurloop combines repeated depth within a token with gated feedback from the preceding token’s final state. A separate stream preserves the current token input as the two sources of information are combined.
+diagram: Current token + gated previous final state → prelude → shared core × R → feedback
+depth: Vertical recurrent depth with a periodic cross-token pass schedule
+kv: Parallel KV caching supports full-prefix decoding
+notes: The study compares 113M–1.3B models at matched training tokens and FLOPs, including runs with fresh and repeated data.
+code: https://github.com/zgcagi/Recurloop
+weights: https://huggingface.co/collections/zgcagi/recurloop
+verified: 2026-12-08

@@ -1,0 +1,31 @@
+id: decomposed-latent-attention
+name: Decomposed Latent Attention
+title: "DLA: Decomposed Latent Attention for Looped Language Models"
+arxiv: "2612.02990"
+published: 2026-12-02
+authors:
+  - Zhenhe Wu
+  - Weihua He
+  - Xinlai Kang
+  - Yaping Jin
+  - Haoyu Wang
+  - Hanlin Xu
+  - Weizhe Lin
+  - Yonghan Dong
+  - Yihang Lou
+  - Xianjie Wu
+  - Yaoyuan Wang
+  - Jie Hu
+  - Hanting Chen
+group: full
+topics:
+  - architecture
+  - efficiency
+summary: DLA represents KV history using a mean across loops and small codes for the differences. A sliding-window variant keeps recent states exact, allowing a training block inside the window to see the same cache dependencies as sequential decoding.
+diagram: Mean across loops + loop-specific contrast code → reconstruct historical KV
+depth: Reconstruct the KV for the requested loop
+kv: Full-dimensional mean and low-dimensional differences, with optional exact recent window
+notes: The study compares resident memory with LLA and HLA on Ouro-1.4B-Thinking and Huginn-3.5B. It reports task scores alongside memory.
+code: ""
+weights: ""
+verified: 2026-12-08

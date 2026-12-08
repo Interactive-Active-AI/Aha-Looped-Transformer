@@ -1,0 +1,24 @@
+id: loopcache
+name: LoopCache
+title: "LoopCache: Accelerating Long-Context Self-Speculative Decoding for Looped Transformers"
+arxiv: "2611.24301"
+published: 2026-11-18
+authors:
+  - Zizhuo Fu
+  - Haochen Huang
+  - Shengxuan Qiu
+  - Linye Wei
+  - Ziyu Tang
+  - Runsheng Wang
+  - Meng Li
+group: full
+topics:
+  - efficiency
+summary: A speculative decoder revises draft tokens when intermediate predictions change with sufficient confidence. It rotates which loop’s cache is read and aligns each verification batch to that rotation.
+diagram: Update draft across intermediate loops → cyclic cache read → verify
+depth: Drafts can be revised before full-depth verification
+kv: One loop’s cache traffic per step, with exceptions for sensitive shallow layers
+notes: The reported comparisons use WaveFront Decoding and LoopSpec on long-context inputs, where repeatedly reading several caches per step is costly.
+code: https://github.com/zZzZ9zZ9/LoopCache
+weights: ""
+verified: 2026-12-08

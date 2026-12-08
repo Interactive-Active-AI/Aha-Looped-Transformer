@@ -1,0 +1,22 @@
+id: vloop
+name: VLoop
+title: "Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video"
+arxiv: "2611.40542"
+published: 2026-11-30
+authors:
+  - Joungbin An
+  - Mi Luo
+  - Kristen Grauman
+group: adaptive
+topics:
+  - multimodal
+  - reasoning
+  - post-training
+summary: The model encodes the video once. Only the question states and a few latent slots repeat through the core, reading the same frames at each pass. Rewards at multiple depths train the ALDER stopping policy.
+diagram: Cached frames + question and latent slots → repeat core → answer
+depth: Learned adaptive reasoning depth
+kv: Video representations are cached across passes
+notes: The authors report a 3.9-point mean gain over their base model across six video benchmarks and approximately 1.2% additional inference FLOPs per extra pass.
+code: https://github.com/jbistanbul/vloop
+weights: https://huggingface.co/jbistanbul/VLoop-7B
+verified: 2026-12-08

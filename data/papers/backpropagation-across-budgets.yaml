@@ -1,0 +1,19 @@
+id: backpropagation-across-budgets
+name: Backward Windows Across Budgets
+title: Deeper Backpropagation or More Updates? Training Looped Language Models Across Budgets
+arxiv: "2610.38422"
+published: 2026-10-28
+authors:
+  - Jiarun Shen
+  - Xiao Li
+group: core
+topics:
+  - training
+summary: A shorter backward window buys more optimizer updates in a fixed time. The authors separate that advantage from how much a single token teaches the model by comparing windows at equal data and again at approximately equal training time.
+diagram: Repeat shared layers → retain gradients for the last k visits
+depth: Forward depth and backward window are separate choices
+kv: Earlier visits fall outside the gradient window
+notes: The shorter window loses much of its advantage as the training budget grows. The comparison covers two window lengths.
+code: ""
+weights: ""
+verified: 2026-12-08

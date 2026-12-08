@@ -1,0 +1,22 @@
+id: jello
+name: JELLO
+title: "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment"
+arxiv: "2612.09015"
+published: 2026-12-05
+authors:
+  - Leo Zhu
+  - Abhinav Shrivastava
+  - Anirud Aggarwal
+group: core
+topics:
+  - multimodal
+  - post-training
+  - training
+summary: An evolutionary search chooses which blocks of a pretrained diffusion Transformer to repeat at which denoising steps. Each candidate inherits its parent’s adapter weights, allowing the loop schedule and the adapted model to improve together.
+diagram: Select loop schedule → adapt blocks on reward → inherit and revise schedule
+depth: Learned per-block and per-step schedules
+kv: See paper
+notes: The study uses human-preference proxies and prompt-following metrics on five backbones. It also tests transfer of an image schedule to video generation.
+code: https://github.com/leo-lj-zhu/jello-code
+weights: https://huggingface.co/jello-diffusion/jello-scale-rae-dit-9.8b
+verified: 2026-12-08

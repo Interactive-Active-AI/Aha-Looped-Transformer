@@ -1,0 +1,24 @@
+id: loop4d
+name: Loop4D
+title: "Loop4D: Embodied World Modeling with 4D VAEs and Looped Diffusion Transformers"
+arxiv: "2611.34199"
+published: 2026-11-25
+authors:
+  - Gen Li
+  - Fan Luo
+  - Mengjun Lin
+  - Shu Han
+  - Bohan Li
+  - Hao Zhao
+group: core
+topics:
+  - multimodal
+  - architecture
+summary: A 4D VAE encodes video appearance and pointmaps into separate latent streams. A shared diffusion Transformer repeatedly updates both streams and passes information between them to predict how a scene changes during manipulation.
+diagram: RGB and pointmap latents → coupled recurrent diffusion blocks → future 4D scene
+depth: Repeated block evaluations within the diffusion backbone
+kv: See paper
+notes: The evaluation includes simulated robotic manipulation. The VAE’s motion-preserving compression and the generator’s recurrent depth are separate parts of the design.
+code: ""
+weights: ""
+verified: 2026-12-08

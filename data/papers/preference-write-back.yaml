@@ -1,0 +1,21 @@
+id: preference-write-back
+name: Preference Write-Back
+title: "Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models"
+arxiv: "2611.33468"
+published: 2026-11-24
+authors:
+  - Hui Chen
+  - Joshua Elsdon
+  - Can Goksen
+group: core
+topics:
+  - post-training
+  - reasoning
+summary: An OLMo model with a shared middle block generates continuations at greater depth. A single-pass update trains the block on those continuations, transferring some of the deeper model’s preferences to later uses of the same weights.
+diagram: Deep continuations → train shared block for one pass → reuse at depth
+depth: One-pass update with evaluation at multiple recurrent depths
+kv: See paper
+notes: The six math benchmarks use a non-recurrent control matched for mid-training tokens and data. Input injection affects whether single-pass training beats full-depth training on the same targets.
+code: ""
+weights: ""
+verified: 2026-12-08

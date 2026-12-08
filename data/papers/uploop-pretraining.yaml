@@ -1,0 +1,23 @@
+id: uploop-pretraining
+name: UpLoop (Pretraining)
+title: "UpLoop: Training Looped Transformers via Upcycling at No Extra Pretraining Compute"
+arxiv: "2610.41720"
+published: 2026-10-30
+authors:
+  - Cheng Liang
+  - Tengfei Zhang
+  - Ya Zhang
+  - Yanfeng Wang
+  - Zhouhan Lin
+group: core
+topics:
+  - training
+  - architecture
+summary: Pretraining starts with a shallow model. Copying learned layers grows the network, and compute saved early pays for repeats of a shared middle block later in training.
+diagram: Shallow stack → copy layers → repeat middle block
+depth: Recurrence added during staged pretraining
+kv: See paper
+notes: The dense comparison matches final parameter count, training tokens and training FLOPs. The reported 22-task average rises from 22.99 to 27.52 at 1.3B parameters.
+code: ""
+weights: ""
+verified: 2026-12-08

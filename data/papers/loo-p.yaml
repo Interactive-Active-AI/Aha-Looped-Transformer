@@ -1,0 +1,24 @@
+id: loo-p
+name: Loo-P
+title: "Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals"
+arxiv: "2611.36567"
+published: 2026-11-26
+authors:
+  - Yiran Xu
+  - Yawen Luo
+  - Hanwen Jiang
+  - Chongjian Ge
+  - Zefan Cai
+group: core
+topics:
+  - training
+  - architecture
+  - multimodal
+summary: Fixed coefficients weight attention, feed-forward updates and visits to a shared block. Selected on small proxy tasks, these coefficients work with residual and optimizer scaling to transfer hyperparameters as the distinct and recurrent depths change.
+diagram: Shared attention and MLP → weighted residual by module and visit
+depth: Sweep distinct layers and recurrence count separately or jointly
+kv: See paper
+notes: At matched compute, sharing is more competitive in the tested vision tasks than in language pretraining. The language runs still favor independent layers.
+code: ""
+weights: ""
+verified: 2026-12-08

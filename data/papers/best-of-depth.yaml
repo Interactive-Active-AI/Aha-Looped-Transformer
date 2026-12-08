@@ -1,0 +1,23 @@
+id: best-of-depth
+name: Best-of-Depth
+title: "Best-of-Depth: Learning Exploratory Dynamics in Looped Transformers"
+arxiv: "2611.04663"
+published: 2026-11-03
+authors:
+  - Shota Takashiro
+  - Takeshi Kojima
+  - Masanori Koyama
+  - Kohei Hayashi
+  - Yusuke Iwasawa
+group: core
+topics:
+  - training
+  - reasoning
+summary: Training rewards the loop with the lowest loss for each target. Different passes can thus specialize in different valid solutions along one recurrent trajectory.
+diagram: Shared updates → read at each depth → minimum target loss
+depth: Multiple depths supply candidate outputs
+kv: Each visited state can contribute a candidate solution
+notes: The largest reported coverage change is on N-Queens completion. The code-generation experiment pools programs generated separately at different fixed depths.
+code: ""
+weights: ""
+verified: 2026-12-08

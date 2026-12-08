@@ -1,0 +1,20 @@
+id: loopd
+name: LoopD
+title: "LoopD: Diffusion Drafting for Looped Language Models"
+arxiv: "2612.03418"
+published: 2026-12-02
+authors:
+  - Wanqi Yang
+  - Shiwei Liu
+group: full
+topics:
+  - efficiency
+  - post-training
+summary: One shallow pass, adapted with low-rank parameters, acts as a diffusion drafter for several token positions. A tree scheduler drafts the next block while older tokens advance through deeper loops and keeps fallback branches for rejected drafts.
+diagram: Shallow diffusion draft + deeper in-flight tokens → tree verification
+depth: One-loop draft with full-depth verification
+kv: See paper
+notes: On Ouro-1.4B under greedy decoding, the authors report up to 5.76× speedup over autoregressive decoding with bitwise-identical outputs across the tested workloads.
+code: ""
+weights: ""
+verified: 2026-12-08

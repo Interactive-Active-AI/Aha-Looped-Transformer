@@ -1,0 +1,22 @@
+id: rectified-looped-transformer
+name: Rectified Looped Transformer
+title: Rectified Looped Transformer
+arxiv: "2611.16265"
+published: 2026-11-12
+authors:
+  - Musheng Li
+  - Jiawei Zhang
+  - Ziyuan Liu
+  - Yuantao Gu
+group: full
+topics:
+  - architecture
+  - training
+summary: A scheduled interpolation combines each hidden state with the shared block’s prediction before the next pass. This controls the size of successive updates without adding parameters to the feedback path.
+diagram: Current state + scheduled fraction of predicted change → next pass
+depth: Interpolation schedule across recurrent passes
+kv: An interpolated hidden state is carried into the next visit
+notes: The bounded-state result depends on assumptions on the update. The empirical checks measure perplexity, perturbation sensitivity and changes in inference depth.
+code: ""
+weights: ""
+verified: 2026-12-08

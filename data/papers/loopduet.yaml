@@ -1,0 +1,21 @@
+id: loopduet
+name: LoopDuet
+title: "Not All Loops Cost the Same: Phase-Dependent Depth for Serving Looped Transformers"
+arxiv: "2611.07211"
+published: 2026-11-04
+authors:
+  - Zhixu Du
+  - Yuhan Cheng
+  - Hai "Helen" Li
+  - Yiran Chen
+group: adaptive
+topics:
+  - efficiency
+summary: LoopDuet gives prompt processing and token generation separate loop budgets. Its serving implementation batches the tokens that need another pass and can change prompt depth according to queue age.
+diagram: Choose prefill and decode depths → compact active tokens → repeat
+depth: Phase-specific budgets with load-aware prefill control
+kv: See paper
+notes: On HotpotQA with one A100, the Huginn configuration serves 19% more throughput than the fastest uniform-depth setting meeting the same accuracy criterion.
+code: ""
+weights: ""
+verified: 2026-12-08

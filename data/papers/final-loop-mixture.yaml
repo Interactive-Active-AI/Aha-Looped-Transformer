@@ -1,0 +1,23 @@
+id: final-loop-mixture
+name: Final-Loop Mixture
+title: Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models
+arxiv: "2612.04683"
+published: 2026-12-02
+authors:
+  - Jonathan Williams
+  - Wenhao Chai
+  - Esin Türeci
+  - Karthik R. Narasimhan
+group: full
+topics:
+  - architecture
+  - efficiency
+  - training
+summary: The final loop runs twice in parallel, once from its usual state and once from a learned offset. A gate combines the next-token predictions. This spends the training compute of an additional pass on two alternative final states.
+diagram: Shared prefix loops → parallel final states → gated prediction
+depth: Two branches at the last loop
+kv: Same KV cache as the deeper sequential comparison
+notes: On 10B FineWeb-Edu tokens, the authors compare 150M–500M models at matched training compute per token. Batch-one time per generated token is 14–29% lower than in the deeper control.
+code: ""
+weights: ""
+verified: 2026-12-08

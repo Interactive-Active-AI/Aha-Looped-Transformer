@@ -1,0 +1,20 @@
+id: depth-reasoning-safety
+name: Depth, Reasoning and Safety
+title: "Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs"
+arxiv: "2612.09976"
+published: 2026-12-06
+authors:
+  - Rui Wang
+group: full
+topics:
+  - interpretability
+  - safety
+  - reasoning
+summary: The authors track how hidden states rotate across the four readout depths of a looped LM. They connect this geometry to both refusal behavior and mathematical reasoning, and test the proposed mechanism with interventions on the hidden states.
+diagram: Read hidden state at each loop → measure rotation, refusals and math accuracy
+depth: Four readout depths in the studied model
+kv: See paper
+notes: The implementation holds per-token computation fixed when changing the readout. The reported depth effects concern the studied model and evaluation settings.
+code: ""
+weights: ""
+verified: 2026-12-08

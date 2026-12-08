@@ -1,0 +1,24 @@
+id: solv3r
+name: Solv3R
+title: "Solv3R: 3D Looped Transformer as a Multi-view Solver"
+arxiv: "2611.02857"
+published: 2026-11-02
+authors:
+  - Jeong-gi Kwak
+  - Andrea Tagliasacchi
+  - Sho Kagami
+  - Yuki Ono
+  - Kwang Moo Yi
+group: core
+topics:
+  - multimodal
+  - architecture
+  - efficiency
+summary: A shared update refines camera poses and scene geometry from the current estimate. New views can join an existing reconstruction while selected, already-solved views stay fixed and provide context.
+diagram: View states → shared geometry update × R → cameras and scene
+depth: Iteration-independent update with selective refinement
+kv: Solved views can supply reusable cached keys and values
+notes: One learned update supports offline reconstruction, incremental mapping, relocalization and streaming.
+code: https://github.com/ubc-vision/solv3r
+weights: https://huggingface.co/jgkwak/solv3r
+verified: 2026-12-08

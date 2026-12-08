@@ -1,0 +1,31 @@
+id: tala
+name: Token-Anchored Latent Attention
+title: Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents
+arxiv: "2611.39694"
+published: 2026-11-29
+authors:
+  - Dehong Zheng
+  - Tong Zhu
+  - Yunkai Chai
+  - Xiaoyang Chen
+  - Zefeng He
+  - Zhe Xu
+  - Xuyang Hu
+  - Xinyu Zhang
+  - Zongliang Wu
+  - Zhongzhi Zhang
+  - Yafu Li
+  - Yu Cheng
+group: full
+topics:
+  - architecture
+  - efficiency
+  - training
+summary: TALA stores a base latent for each token and smaller latents specific to a computation stage. Each layer reconstructs keys and values from both, sharing the base across physical layers and across loop iterations.
+diagram: Token base + stage latent → layer-specific KV readout
+depth: Shared representations span layers and recurrent passes
+kv: One base latent per token plus compact stage latents
+notes: Under equal-token pretraining, the authors report about 12× KV compression and 28.4% fewer training FLOPs than their vanilla looped Transformer.
+code: https://github.com/ddshif/TALA
+weights: https://huggingface.co/zdh2026/TALA-450M-20B
+verified: 2026-12-08

@@ -1,0 +1,22 @@
+id: loop-pp
+name: Loop-PP
+title: A Pipeline-Parallel System for Depth-Recurrent Models
+arxiv: "2611.30581"
+published: 2026-11-23
+authors:
+  - Yunjia Xi
+  - Jiarui Qin
+  - Di Yin
+  - Xing Sun
+group: full
+topics:
+  - training
+  - efficiency
+summary: A pipeline schedule gives each return to a device its own slot. It orders forward and backward visits to shared stages, including the return from the final stage to the first, and overlaps transfers with local computation.
+diagram: Split shared stack into stages → schedule repeated visits and back edges
+depth: Each microbatch revisits physical stages over recurrent depth
+kv: See paper
+notes: The authors check bitwise agreement with a single-stage reference. On their 8B–60B MoE runs, peak memory falls by up to 32.8% and best observed throughput rises by 12.7% at fixed compute.
+code: ""
+weights: ""
+verified: 2026-12-08

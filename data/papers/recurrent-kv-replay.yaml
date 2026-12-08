@@ -1,0 +1,24 @@
+id: recurrent-kv-replay
+name: Recurrent KV Replay
+title: Architectures and KV Replay for Depth-Recurrent Language Models
+arxiv: "2611.19446"
+published: 2026-11-14
+authors:
+  - Lucia Licakova
+  - Niklas Schmidinger
+  - Lukas Hauzenberger
+  - Sebastian Böck
+  - Sepp Hochreiter
+group: core
+topics:
+  - architecture
+  - efficiency
+  - training
+summary: Selected passes write KV states during training and decoding. Later passes reuse those entries. The same study compares this cache layout with looped hybrids and a dedicated recurrent workspace.
+diagram: Selected loop writes KV → later loops replay that KV
+depth: Write and reuse passes specified by the replay layout
+kv: Multiple recurrent visits share each selected write
+notes: Hybrid results depend on the recurrent mixer and on the frequency of attention layers. The KV-replay comparison uses a looped Transformer with a separate cache at every pass.
+code: ""
+weights: ""
+verified: 2026-12-08

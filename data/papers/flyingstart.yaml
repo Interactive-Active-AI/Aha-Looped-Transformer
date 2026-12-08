@@ -1,0 +1,21 @@
+id: flyingstart
+name: FlyingStart
+title: "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models"
+arxiv: "2611.34492"
+published: 2026-11-25
+authors:
+  - Runguo Li
+  - Dezhen Lu
+  - Zixiang Ni
+group: adaptive
+topics:
+  - efficiency
+  - architecture
+summary: A linear map predicts a good starting state for the next token from the previous token’s terminal state. The authors fit it on a frozen model and keep the same convergence test for deciding when to stop.
+diagram: Previous terminal state → fitted warm start → iterate to stopping threshold
+depth: Fixed-point stopping from a learned initial state
+kv: The warm start reuses a terminal hidden state
+notes: On Huginn-0125, the authors report 14–19% fewer decoding layers at matched accuracy and 16–18% higher batched throughput across two serving engines.
+code: ""
+weights: ""
+verified: 2026-12-08

@@ -1,0 +1,24 @@
+id: loopback-transformer
+name: Loopback Transformer
+title: "Loopback Transformer: Towards a Unified View of Residual Looped Transformers"
+arxiv: "2611.07226"
+published: 2026-11-04
+authors:
+  - Xuan Ouyang
+  - Zefan Cai
+  - Chenlong Zhang
+  - Cheng Luo
+  - Ke Wan
+  - Junjie Hu
+group: core
+topics:
+  - architecture
+  - training
+summary: The recurrent stack keeps its input on a separate path and stores each block’s update. A geometric weighting rule sets the total update mass, and attention distributes it across earlier updates.
+diagram: Stack input + weighted history of block updates → next block
+depth: Shared middle stack repeated between prefix and coda
+kv: Residual history stores block updates
+notes: The ClimbMix comparisons match training tokens and executed depth. The reported 40–75% ratio counts Transformer parameters only, excluding embeddings and the output head.
+code: https://github.com/yancyou/Loopback
+weights: ""
+verified: 2026-12-08

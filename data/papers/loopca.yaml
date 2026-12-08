@@ -1,0 +1,28 @@
+id: loopca
+name: LoopCA
+title: "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control"
+arxiv: "2611.41903"
+published: 2026-11-30
+authors:
+  - Shu Han
+  - Bohan Li
+  - Shuaiwei Wang
+  - Gen Li
+  - Hangyu Li
+  - Yu Dong
+  - Ji Wu
+  - Hao Zhao
+  - Xiaopeng Li
+group: core
+topics:
+  - multimodal
+  - architecture
+  - efficiency
+summary: A recurrent diffusion core predicts RGB video and pointmaps in two streams. Camera rays and robot motion are represented on the same pixel grid, and the geometry stream reads appearance features through a stop-gradient connection.
+diagram: Aligned camera/action fields → shared recurrent RGB and geometry core → video and pointmaps
+depth: Several supervised exits support a chosen inference depth
+kv: See paper
+notes: On camera-diverse RoboTwin, the two-loop setting reduces latency by 25.7% with a 0.15 dB drop in PSNR compared with the four-loop setting.
+code: ""
+weights: ""
+verified: 2026-12-08

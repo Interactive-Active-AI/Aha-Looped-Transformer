@@ -1,0 +1,25 @@
+id: molt
+name: Mixture-of-Loops Transformer
+title: Mixture-of-Loops Transformer
+arxiv: "2611.34923"
+published: 2026-11-25
+authors:
+  - Lianghui Zhu
+  - Shijie Wang
+  - Xinggang Wang
+  - Jinze Bai
+  - Bo Wang
+  - Xiang Bai
+group: full
+topics:
+  - architecture
+  - training
+  - efficiency
+summary: Mixture-of-Loops Attention lets one pass retrieve KV states from others. One variant carries the residual stream. Another restarts from token embeddings and reads earlier positions from the preceding loop, enabling parallel training and a single-traversal decoding mode.
+diagram: Earlier-loop KV memory + current local KV → attention → next state
+depth: Residual, KV-only and U-shaped loop layouts
+kv: Attention reads selected memory across depths and loops
+notes: The quality experiments include dense and MoE models. The reported latency close to ordinary OLMo3 uses the small, roughly 113M-parameter model.
+code: https://github.com/hustvl/MoLT
+weights: ""
+verified: 2026-12-08

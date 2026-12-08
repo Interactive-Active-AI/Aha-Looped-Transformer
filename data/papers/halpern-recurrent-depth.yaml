@@ -1,0 +1,19 @@
+id: halpern-recurrent-depth
+name: A Fixed-Point View of Recurrent Depth
+title: "How to build and train your recurrent-depth model: A fixed-point perspective"
+arxiv: "2611.31513"
+published: 2026-11-23
+authors:
+  - Thomas Pethick
+group: core
+topics:
+  - theory
+  - training
+summary: The authors identify input injection in a shared recurrent update with Halpern iteration. The analysis links the step-size schedule to how many past visits need gradients, and motivates the Sparrow optimizer for different parameter groups.
+diagram: Inject original input at each pass → truncated backpropagation
+depth: The theoretical backward window grows polylogarithmically with forward depth
+kv: See paper
+notes: The convergence guarantee requires a Lipschitz update and a sufficiently slow decay of the step size. The paper derives specific norm conditions for SwiGLU.
+code: https://github.com/tmpethick/sparrow
+weights: ""
+verified: 2026-12-08

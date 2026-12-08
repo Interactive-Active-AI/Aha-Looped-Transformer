@@ -1,0 +1,19 @@
+id: loop-count-schedules
+name: Loop-Count Schedules
+title: "Loop-Count Schedules in Looped Transformers: An Empirical Study"
+arxiv: "2611.29704"
+published: 2026-11-22
+authors:
+  - Konstantin Kolokolov
+group: full
+topics:
+  - training
+  - interpretability
+summary: The authors compare fixed and sampled loop counts during pretraining. Including one-pass examples pushes the residual gates toward smaller updates. Requiring at least two passes preserves larger updates in the tested models.
+diagram: Draw training depth → repeat gated shared block → next-token loss
+depth: Fixed 2, uniform 1–6, or sampled 2–4 passes
+kv: The study also tests reusing first-pass keys and values
+notes: The sweep covers 46M–110M parameters and 2B training tokens. Sampling two to four passes gives the best validation loss among the tested looped schedules.
+code: https://github.com/kvoyager/gatedloop-transformer
+weights: ""
+verified: 2026-12-08

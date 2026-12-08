@@ -1,0 +1,29 @@
+id: dory-4b
+name: Dory1.0-4B
+title: "Dory1.0-4B: A Looped Normalized-GPT"
+arxiv: "2611.03998"
+published: 2026-11-02
+authors:
+  - Maxim Fishman
+  - Simeng Sun
+  - Shantanu Acharya
+  - Faisal Ladhak
+  - Brian Chmiel
+  - Santiago Akle Serano
+  - Ron Banner
+  - Boris Ginsburg
+  - Krishna C. Puvvada
+group: core
+topics:
+  - architecture
+  - training
+  - post-training
+  - efficiency
+summary: A 4B normalized Transformer places a recurrent block between input and output blocks. Training mixes local and global attention, then uses a difficulty-aware loop curriculum during post-training.
+diagram: Input block → shared normalized blocks × R → output block
+depth: Inference budget selected for each run
+kv: The last loop supplies the retained KV cache
+notes: The authors pretrain on six trillion tokens and extend the context to 256K. NVIDIA dates its checkpoint release to October 16, ahead of the November 2 arXiv paper.
+code: ""
+weights: https://huggingface.co/collections/nvidia/nemotron-labs-dory
+verified: 2026-12-08

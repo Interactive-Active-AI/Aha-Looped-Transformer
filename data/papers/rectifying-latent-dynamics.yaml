@@ -1,0 +1,24 @@
+id: rectifying-latent-dynamics
+name: Rectifying Latent Dynamics
+title: Rectifying Latent Dynamics inside Looped Transformers
+arxiv: "2611.37814"
+published: 2026-11-27
+authors:
+  - Jizhihui Liu
+  - Mingyue Guo
+  - Jinpeng Wang
+  - Lu Wang
+  - Yaowei Wang
+group: core
+topics:
+  - post-training
+  - interpretability
+  - reasoning
+summary: "The study traces two ways looped predictions can deteriorate with depth: an oversized first update and drift late in the trajectory. Small trainable modules moderate the step size and direction, and clipping bounds very large updates."
+diagram: Depth-conditioned modulator → direction correction → clipped recurrent update
+depth: Evaluated at training depths and extrapolated loop counts
+kv: See paper
+notes: The tests cover 18 language and vision-language benchmarks. On ChartQA the authors compare extended-depth LoopVL with its own score at its default depth.
+code: ""
+weights: ""
+verified: 2026-12-08

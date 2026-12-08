@@ -1,0 +1,20 @@
+id: loon
+name: LOON
+title: "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs"
+arxiv: "2612.05572"
+published: 2026-12-03
+authors:
+  - Zhe Dong
+  - Guanyu Cai
+  - Jiliang Wang
+group: full
+topics:
+  - efficiency
+summary: On mobile NPUs, LOON batches projections across loop rounds, groups attention reads by round and uses spare rows of the output projection to check drafts early. It overlaps preparation of the next weight block with the current multiplication.
+diagram: Pack mixed-round projections → round-local attention → check drafts
+depth: Cross-round speculative execution on existing checkpoints
+kv: Round-specific KV written in the layout used by the attention kernel
+notes: Across three phones, three models and three benchmarks, throughput is 1.31–3.94× the fastest baseline in each configuration under the same speculative strategy.
+code: ""
+weights: ""
+verified: 2026-12-08

@@ -1,0 +1,19 @@
+id: loopseer
+name: LoopSeer
+title: "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models"
+arxiv: "2612.10513"
+published: 2026-12-07
+authors:
+  - Muhan Xiao
+  - Shijian Li
+group: core
+topics:
+  - efficiency
+summary: A speculative decoder for shared MoE cores aligns draft features with the target’s recurrent stages. It divides a hardware-specific verification budget among requests and verifies tree branches with a separate causal history along each path.
+diagram: Align draft features → allocate candidate nodes → verify paths through sparse core
+depth: Multi-pass verification with a budget on candidate nodes
+kv: The verifier preserves per-branch short-convolution history
+notes: The evaluation uses two Inkling 2 Mini checkpoints. It reports separate speedups for an external drafter and for native drafting with the target weights.
+code: ""
+weights: ""
+verified: 2026-12-08

@@ -1,0 +1,27 @@
+id: tinyloop
+name: TinyLoop
+title: "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs"
+arxiv: "2612.10823"
+published: 2026-12-07
+authors:
+  - Bochong Zhang
+  - Peng-Tao Jiang
+  - Chengcheng Liu
+  - Bo Li
+  - Bin Li
+  - Xuhui Fan
+  - Chi-Man Pun
+  - Xiaodong Cun
+group: core
+topics:
+  - multimodal
+  - post-training
+  - efficiency
+summary: After pruning diffusion blocks, TinyLoop learns how often to reuse each remaining block under a compute budget. Intermediate features from the pretrained teacher then supervise the compact student.
+diagram: Prune blocks → allocate repeat counts → distill intermediate features
+depth: Learned execution count for each retained block
+kv: See paper
+notes: On ImageNet at 256×256 the DiT-XL/2 experiment cuts parameters by 49.6%, with FID-50K changing from 2.27 to 2.76.
+code: https://github.com/GVCLab/TinyLoop
+weights: ""
+verified: 2026-12-08

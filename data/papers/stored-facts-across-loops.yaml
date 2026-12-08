@@ -1,0 +1,23 @@
+id: stored-facts-across-loops
+name: When Do Stored Facts Become Available?
+title: When do stored facts become available in looped transformers?
+arxiv: "2611.28808"
+published: 2026-11-21
+authors:
+  - Fabio Valerio Massoli
+  - Arnau Padrés Masdemont
+  - Jordi Ros Giralt
+  - Arash Behboodi
+group: full
+topics:
+  - interpretability
+  - reasoning
+  - training
+summary: Probes follow how facts encoded in model weights become readable across passes. On multi-hop questions, intermediate entities become decodable in chain order. Replacing one entity representation can redirect the eventual answer.
+diagram: Query → recurrent states → depth-specific entity readouts
+depth: Measurements and interventions at successive passes
+kv: Readouts track entity information in the hidden state
+notes: Single-hop retrieval timing depends on supervision. Supervising every pass makes nearly all final readable information available after one loop on the tested synthetic tasks.
+code: ""
+weights: ""
+verified: 2026-12-08

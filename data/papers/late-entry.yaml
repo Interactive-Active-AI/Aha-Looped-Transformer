@@ -1,0 +1,22 @@
+id: late-entry
+name: Late Entry
+title: Late Entry in Looped Language Models
+arxiv: "2611.24576"
+published: 2026-11-18
+authors:
+  - Ziqi Jin
+  - Jiaxi Li
+  - Weiwen Xu
+  - Aixin Sun
+group: adaptive
+topics:
+  - efficiency
+  - post-training
+summary: New tokens enter the last few passes and attend to deep context from earlier tokens. Committed tokens complete their remaining work alongside later decoding steps. A verifier can roll drafts back when deeper states disagree.
+diagram: Deep prefix KV → late entry for draft block → wake verification
+depth: Choose final K of T passes on the critical path
+kv: Prior tokens complete their full-depth cache off the critical path
+notes: The evaluation distinguishes greedy-exact decoding from margin-tolerant and rollback-free operation. Speed depends on the model, total loop count and tolerance.
+code: https://github.com/Xalp/LateComer
+weights: ""
+verified: 2026-12-08

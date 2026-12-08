@@ -1,0 +1,26 @@
+id: mota
+name: Moment-Tilted Attention
+title: "MoTA: Moment-Tilted Attention for Looped Transformers"
+arxiv: "2611.39477"
+published: 2026-11-29
+authors:
+  - Long Qian
+  - Bingke Zhu
+  - Yu Li
+  - Xiaomian Kang
+  - Jiajun Zhang
+  - Yingying Chen
+  - Jinqiao Wang
+group: core
+topics:
+  - architecture
+  - training
+  - theory
+summary: An attention read also writes a compact target for the next pass. The next attention distribution shifts toward that target using learned source features, their covariance and a closed-form step size.
+diagram: Attention read → write target moment → tilt next loop’s attention
+depth: One retrieval target passed between adjacent loops
+kv: The carried target describes the next attention read
+notes: The theoretical descent guarantee concerns the dual objective. The pretraining comparison evaluates four model sizes against ordinary looped Transformers.
+code: ""
+weights: ""
+verified: 2026-12-08

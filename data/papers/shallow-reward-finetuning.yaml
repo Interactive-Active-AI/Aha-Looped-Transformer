@@ -1,0 +1,26 @@
+id: shallow-reward-finetuning
+name: Shallow Reward Fine-Tuning
+title: "Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models"
+arxiv: "2612.03067"
+published: 2026-12-02
+authors:
+  - Boshi Zhang
+  - SiYuan Ma
+  - Yudong Gao
+  - Yutian Zhang
+  - Fenghua Zhang
+  - Xiaojin Huang
+  - Runhan Huang
+group: core
+topics:
+  - post-training
+  - reasoning
+  - multimodal
+summary: Reward fine-tuning updates a shared block using shallow rollouts. Reusing the updated weights throughout a deeper run can improve the model at deployment depths it skipped during fine-tuning.
+diagram: Shallow reward rollout → update shared weights → deploy at greater depth
+depth: Training and deployment loop counts can differ
+kv: See paper
+notes: The comparisons match training time across image, language and vision-language models. The useful shallow depth depends on whether its outputs already provide a reward signal.
+code: https://github.com/DocZbs/ShallowTraining
+weights: ""
+verified: 2026-12-08

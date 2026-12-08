@@ -1,0 +1,28 @@
+id: loom-loop-invariant-memory
+name: LooM (Loop-Invariant Memory)
+title: "LooM: Loop-Invariant Memory for Causal Encoder-Decoder Language Models"
+arxiv: "2611.06835"
+published: 2026-11-04
+authors:
+  - Lele Yang
+  - Muxi Diao
+  - Zhonghao Yan
+  - Jiankang Chen
+  - Bin Wen
+  - Tingting Gao
+  - Wentao Zhang
+  - Kongming Liang
+  - Zhanyu Ma
+  - Weiran Xu
+group: adaptive
+topics:
+  - architecture
+  - efficiency
+summary: In a causal encoder-decoder, decoder layers after the first can be repeated independently. Training samples execution budgets so one checkpoint can spend extra compute while reading a fixed global memory.
+diagram: Causal encoder → global memory → independently repeated decoder layers
+depth: Budgets from 3 to 21 layer executions per token
+kv: Each repeated layer writes a token’s KV on its first visit
+notes: Which budgets are sampled during training affects the gains from additional decoder computation at inference.
+code: ""
+weights: ""
+verified: 2026-12-08

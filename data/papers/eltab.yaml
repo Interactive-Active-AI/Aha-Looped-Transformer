@@ -1,0 +1,24 @@
+id: eltab
+name: ElTab
+title: "ElTab: Elastically Looped Tabular Transformers"
+arxiv: "2610.41819"
+published: 2026-10-30
+authors:
+  - Mieszko Komisarczyk
+  - Saurabh Mathur
+  - Maurice Kraus
+  - Sriraam Natarajan
+  - Kristian Kersting
+group: adaptive
+topics:
+  - multimodal
+  - training
+  - efficiency
+summary: A tabular Transformer receives supervision at randomly sampled exits. The same checkpoint can then classify tables at several budgets by changing how many times its shared layers run.
+diagram: Table tokens → repeated blocks → selected exit
+depth: Exit depth chosen for the deployment budget
+kv: See paper
+notes: Across 30 OpenML classification datasets, one elastic model matches six models trained for individual depths. The reported 25% inference-FLOP saving uses a 12-layer TabPFN-style baseline.
+code: https://anonymous.4open.science/r/ElTab--4684/README.md
+weights: ""
+verified: 2026-12-08

@@ -1,0 +1,20 @@
+id: loopmax
+name: LoopMax
+title: "LoopMax: Aggressive Speculative Decoding for Looped Transformers"
+arxiv: "2612.11533"
+published: 2026-12-07
+authors:
+  - Haiquan Lu
+  - Zigeng Chen
+  - Xinchao Wang
+group: full
+topics:
+  - efficiency
+summary: Shallow passes borrow the target’s weights and deep prefix cache to draft several tokens in parallel. Checks at intermediate depths allow more than one block of drafts to reach the same full-depth verification pass.
+diagram: Deep prefix KV → shallow block drafts → cross-depth checks → full-depth verify
+depth: Several speculative blocks per full-depth target pass
+kv: Shallow drafts read final-loop prefix KV
+notes: Across three models and seven benchmarks, the authors report 9.9× mean speedup over autoregressive decoding. The mean accepted length exceeds 16 tokens.
+code: https://github.com/haiquanlu/LoopMax
+weights: https://huggingface.co/collections/haiquanlu/loopmax
+verified: 2026-12-08

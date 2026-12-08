@@ -1,0 +1,27 @@
+id: looped-wam
+name: Looped-WAM
+title: "Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling"
+arxiv: "2611.36219"
+published: 2026-11-26
+authors:
+  - Jingpeng Yang
+  - Yikun Wang
+  - Panjun Liu
+  - Xinyao Zhuang
+  - Weiye Xu
+  - Jiajun Deng
+  - Wengang Zhou
+  - Houqiang Li
+group: adaptive
+topics:
+  - multimodal
+  - architecture
+  - efficiency
+summary: A world action model predicts actions and visual outcomes using Transformer blocks shared across iterations. Its adaptive inference rule varies the depth used to refine a prediction before the robot acts.
+diagram: Observation → recurrent world action model → action and visual prediction
+depth: Adaptive passes in the action branch
+kv: One video prefill pass supplies context for action refinement
+notes: The authors measure both model computation and the number of physical execution steps to finish a task, including experiments on real hardware.
+code: https://github.com/Looped-WAM/Looped-WAM
+weights: https://huggingface.co/flyflying/Looped-WAM
+verified: 2026-12-08

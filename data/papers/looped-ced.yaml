@@ -1,0 +1,24 @@
+id: looped-ced
+name: Looped CED
+title: "Looping Deeper Without Growing the KV Cache: Recurrent Depth for Causal Encoder-Decoders"
+arxiv: "2611.13378"
+published: 2026-11-09
+authors:
+  - Jiaqi Leng
+  - Minshen Zhang
+  - Zhaofeng Sun
+  - Yu-Yang Qian
+  - Peng Zhao
+  - Hao Zhang
+group: core
+topics:
+  - architecture
+  - efficiency
+summary: A looped causal encoder refines the global memory read by the decoder. Stochastic training depth brings the encoder states at successive rounds close enough to serve the model with a shared final-round cache.
+diagram: Recurrent encoder → shared global KV → causal decoder
+depth: Stochastic encoder depth in training, configurable rounds at inference
+kv: Final-round global KV shared over rounds and across consuming layers
+notes: The authors report 86–93% of a conventional looped Transformer’s gain with one sixth of its global KV. They also test serving on a four-GB200 node.
+code: ""
+weights: ""
+verified: 2026-12-08

@@ -1,0 +1,21 @@
+id: distill-to-loop
+name: Distill to Loop
+title: "Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth"
+arxiv: "2611.31977"
+published: 2026-11-24
+authors:
+  - Chenru Wang
+  - Shengwei An
+group: full
+topics:
+  - multimodal
+  - post-training
+  - efficiency
+summary: Dooop initializes a shared diffusion student from a pretrained untied teacher and trains each recurrent output toward that teacher. Treating depth as an integration axis also allows higher-order steps and guidance between two loop readouts.
+diagram: Pretrained DiT → shared student → teacher supervision at each loop
+depth: Caller chooses the number of depth iterations per denoising step
+kv: See paper
+notes: An SD3-medium student with about 37% of the teacher’s parameters matches its average across four image metrics at two to four loops.
+code: https://github.com/WinterCCC/Distill-to-Loop
+weights: https://huggingface.co/ShimaRinC/Distill-to-Loop
+verified: 2026-12-08

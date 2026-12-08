@@ -1,0 +1,25 @@
+id: loopvim
+name: LoopViM
+title: "LoopViM: Looped Visual Memory Transformer"
+arxiv: "2612.11715"
+published: 2026-12-07
+authors:
+  - Xingyu Chen
+  - Yue Chen
+  - Huachen Gao
+  - Baorui Ma
+  - Andreas Geiger
+  - Anpei Chen
+group: core
+topics:
+  - multimodal
+  - architecture
+  - efficiency
+summary: A compact working memory repeatedly gathers evidence from dense image features and sends it back to them. The model learns across memory sizes and recurrent depths so both can be adjusted when reconstructing a scene.
+diagram: Dense views ⇄ compact memory → repeat → dense 3D predictions
+depth: Selectable memory capacity and number of recurrent passes
+kv: Compact visual working memory persists across iterations
+notes: On multi-view reconstruction the authors match the full-attention DVLT baseline’s quality at about one fifth of its compute. The large-scene runtime profile uses 1,000 views.
+code: https://github.com/Inception3D/LoopViM
+weights: https://huggingface.co/Inception3D/LoopViM
+verified: 2026-12-08

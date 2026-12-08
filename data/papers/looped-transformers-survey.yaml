@@ -1,0 +1,33 @@
+id: looped-transformers-survey
+name: Looped Transformers Survey
+title: "Looped Transformers: Architecture, Training, and Inference"
+arxiv: "2611.35712"
+published: 2026-11-26
+authors:
+  - Minh Le
+  - Truong Giang Doan
+  - Bao-Ngoc Dao
+  - Minh Chu Xuan
+  - Binh Anh Nguyen
+  - Pham Chau Long
+  - Huy Huu Nguyen
+  - Quyen Tran
+  - Quan Dao
+  - Yong Liu
+  - Dimitris N. Metaxas
+  - Jieyang Chen
+  - Yingyan Celine Lin
+  - Linh Ngo Van
+group: core
+topics:
+  - architecture
+  - training
+  - efficiency
+summary: A survey organizes language-model work around which weights are shared, how recurrent depth is trained, and how passes are executed at inference. It relates design choices to parameter limits, training budget and serving constraints.
+diagram: Choose sharing pattern → choose training depth → evaluate serving cost
+depth: Survey covers fixed and adaptive budgets
+kv: Compares cache designs across the surveyed methods
+notes: Two deployment scenarios illustrate the selection framework. Its tables synthesize evidence from studies with different models and conditions.
+code: https://github.com/ngocdaobao/Awesome-Looped-Transformers
+weights: ""
+verified: 2026-12-08

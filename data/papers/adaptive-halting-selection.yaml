@@ -1,0 +1,19 @@
+id: adaptive-halting-selection
+name: When Does Adaptive Halting Win?
+title: When Does Adaptive Halting Win? Selection Rules Matter in Looped Language Models
+arxiv: "2611.02333"
+published: 2026-11-02
+authors:
+  - Mahesh Reddy Pagadala
+group: adaptive
+topics:
+  - efficiency
+  - interpretability
+summary: A frozen four-loop Ouro model supplies trajectories for comparing a learned stability probe, the native exit gate and a divergence between successive predictions. Changing how stopping thresholds are selected can reverse the ranking.
+diagram: Loop readouts → select a threshold → per-question stopping decision
+depth: Up to four loops on Ouro-1.4B
+kv: Savings estimated from stored, full-depth trajectories
+notes: The preregistered test covers 8,517 questions. The choice of rule for enforcing an accuracy-loss budget can reverse which stopping method appears to save more work.
+code: https://github.com/lonewolf15116/lookahead-halting
+weights: ""
+verified: 2026-12-08

@@ -1,0 +1,23 @@
+id: floodgates
+name: Floodgates
+title: Looped Models are Fast Multi-Token Predictors
+arxiv: "2611.33896"
+published: 2026-11-25
+authors:
+  - Ayhan Suleymanzade
+  - Sean McLeish
+  - Sehoon Kim
+  - Jinwoo Kim
+  - Antoine Bosselut
+group: full
+topics:
+  - efficiency
+  - post-training
+summary: Shallow loops predict a block of masked future tokens in parallel. Low-rank adapters teach the model to draft, while the deeper prefix states available from verification help condition the next draft.
+diagram: Deep prefix + mask slots → shallow parallel draft → full-depth verify
+depth: Shallow drafting with full-depth target verification
+kv: Drafts condition on the deep prefix cache
+notes: The authors evaluate seven models under greedy and sampled decoding. The largest reported acceleration is 7.5×, and the result varies with batch size and workload.
+code: https://github.com/MisakiTaro0414/floodgates
+weights: https://huggingface.co/MisakiTaro0414/floodgates
+verified: 2026-12-08

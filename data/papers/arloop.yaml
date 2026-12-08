@@ -1,0 +1,22 @@
+id: arloop
+name: ARLoop
+title: "ARLoop: Fully-Open Pre-trained Looped Transformers with Attention Residuals"
+arxiv: "2611.05234"
+published: 2026-11-03
+authors:
+  - Yuekun Yao
+  - Yupei Du
+  - Dawei Zhu
+  - Huan Sun
+group: full
+topics:
+  - architecture
+  - training
+summary: Each shared layer uses attention over earlier depth states to construct its residual input. A sliding window makes recent states directly available, including states from previous trips through the stack.
+diagram: Shared stack × R ← attention over recent depth states
+depth: Controlled sweeps use one to five passes. The 1.2B release uses three.
+kv: Depth attention acts on residual states
+notes: The 140M and 370M experiments compare residual designs. The 1.2B checkpoint was pretrained on 500B tokens.
+code: https://github.com/OSU-NLP-Group/ARLoop
+weights: https://huggingface.co/osunlp/ARLoop-1.2B
+verified: 2026-12-08

@@ -4,7 +4,7 @@
 
 [Explore the live atlas](https://interactive-active-ai.github.io/Aha-Looped-Transformer/) · [Submit a paper](https://github.com/Interactive-Active-AI/Aha-Looped-Transformer/issues/new?template=submit-paper.yml) · [Contribution guide](CONTRIBUTING.md)
 
-Browse 199 curated works, follow their publication timeline, and compare recurrence and depth control.
+Browse 259 curated works, follow their publication timeline, and compare recurrence and depth control.
 
 ## Collection
 
@@ -12,6 +12,66 @@ This table and the website are generated from the same files in `data/papers/`. 
 
 | Work | First published | Focus | Sources |
 | --- | --- | --- | --- |
+| [LoopMap](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopmap/) | 2026-12-07 | Adaptive depth | [Paper](https://arxiv.org/abs/2612.10865) · [Code / project](https://github.com/facebookresearch/loopmap) · [Weights](https://huggingface.co/facebook/loopmap) |
+| [LoopMax](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopmax/) | 2026-12-07 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2612.11533) · [Code / project](https://github.com/haiquanlu/LoopMax) · [Weights](https://huggingface.co/collections/haiquanlu/loopmax) |
+| [LoopSeer](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopseer/) | 2026-12-07 | Core recurrence | [Paper](https://arxiv.org/abs/2612.10513) |
+| [LoopViM](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopvim/) | 2026-12-07 | Core recurrence | [Paper](https://arxiv.org/abs/2612.11715) · [Code / project](https://github.com/Inception3D/LoopViM) · [Weights](https://huggingface.co/Inception3D/LoopViM) |
+| [TinyLoop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/tinyloop/) | 2026-12-07 | Core recurrence | [Paper](https://arxiv.org/abs/2612.10823) · [Code / project](https://github.com/GVCLab/TinyLoop) |
+| [Depth, Reasoning and Safety](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/depth-reasoning-safety/) | 2026-12-06 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2612.09976) |
+| [JELLO](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/jello/) | 2026-12-05 | Core recurrence | [Paper](https://arxiv.org/abs/2612.09015) · [Code / project](https://github.com/leo-lj-zhu/jello-code) · [Weights](https://huggingface.co/jello-diffusion/jello-scale-rae-dit-9.8b) |
+| [LoopHR](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loophr/) | 2026-12-05 | Adaptive depth | [Paper](https://arxiv.org/abs/2612.09152) · [Code / project](https://loophr.github.io/) |
+| [LoopTransX](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/looptransx/) | 2026-12-05 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2612.08874) |
+| [CED-Loop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/ced-loop/) | 2026-12-04 | Core recurrence | [Paper](https://arxiv.org/abs/2612.07005) |
+| [Loop2Vec](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loop2vec/) | 2026-12-04 | Core recurrence | [Paper](https://arxiv.org/abs/2612.07682) |
+| [LOON](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loon/) | 2026-12-03 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2612.05572) |
+| [BiLoopFormer](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/biloopformer/) | 2026-12-02 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2612.03102) |
+| [Decomposed Latent Attention](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/decomposed-latent-attention/) | 2026-12-02 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2612.02990) |
+| [Final-Loop Mixture](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/final-loop-mixture/) | 2026-12-02 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2612.04683) |
+| [LoopD](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopd/) | 2026-12-02 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2612.03418) |
+| [Recurloop Transformer](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/recurloop/) | 2026-12-02 | Core recurrence | [Paper](https://arxiv.org/abs/2612.03907) · [Code / project](https://github.com/zgcagi/Recurloop) · [Weights](https://huggingface.co/collections/zgcagi/recurloop) |
+| [Shallow Reward Fine-Tuning](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/shallow-reward-finetuning/) | 2026-12-02 | Core recurrence | [Paper](https://arxiv.org/abs/2612.03067) · [Code / project](https://github.com/DocZbs/ShallowTraining) |
+| [LoopCA](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopca/) | 2026-11-30 | Core recurrence | [Paper](https://arxiv.org/abs/2611.41903) |
+| [VLoop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/vloop/) | 2026-11-30 | Adaptive depth | [Paper](https://arxiv.org/abs/2611.40542) · [Code / project](https://github.com/jbistanbul/vloop) · [Weights](https://huggingface.co/jbistanbul/VLoop-7B) |
+| [Moment-Tilted Attention](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/mota/) | 2026-11-29 | Core recurrence | [Paper](https://arxiv.org/abs/2611.39477) |
+| [Token-Anchored Latent Attention](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/tala/) | 2026-11-29 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.39694) · [Code / project](https://github.com/ddshif/TALA) · [Weights](https://huggingface.co/zdh2026/TALA-450M-20B) |
+| [Rectifying Latent Dynamics](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/rectifying-latent-dynamics/) | 2026-11-27 | Core recurrence | [Paper](https://arxiv.org/abs/2611.37814) |
+| [Loo-P](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loo-p/) | 2026-11-26 | Core recurrence | [Paper](https://arxiv.org/abs/2611.36567) |
+| [Looped Transformers Survey](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/looped-transformers-survey/) | 2026-11-26 | Core recurrence | [Paper](https://arxiv.org/abs/2611.35712) · [Code / project](https://github.com/ngocdaobao/Awesome-Looped-Transformers) |
+| [Looped-WAM](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/looped-wam/) | 2026-11-26 | Adaptive depth | [Paper](https://arxiv.org/abs/2611.36219) · [Code / project](https://github.com/Looped-WAM/Looped-WAM) · [Weights](https://huggingface.co/flyflying/Looped-WAM) |
+| [Floodgates](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/floodgates/) | 2026-11-25 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.33896) · [Code / project](https://github.com/MisakiTaro0414/floodgates) · [Weights](https://huggingface.co/MisakiTaro0414/floodgates) |
+| [FLUENT](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/fluent/) | 2026-11-25 | Adaptive depth | [Paper](https://arxiv.org/abs/2611.33722) · [Code / project](https://msseok96-cpu.github.io/FLUENT/) |
+| [FlyingStart](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/flyingstart/) | 2026-11-25 | Adaptive depth | [Paper](https://arxiv.org/abs/2611.34492) |
+| [Loop4D](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loop4d/) | 2026-11-25 | Core recurrence | [Paper](https://arxiv.org/abs/2611.34199) |
+| [Matched-Budget Looped MoE](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/matched-budget-looped-moe/) | 2026-11-25 | Core recurrence | [Paper](https://arxiv.org/abs/2611.34276) · [Code / project](https://github.com/lxi01766/Scaling-Looped-MoE-Language-Models-under-Matched-Budgets-Information-Flow-and-Parameter-Allocation) |
+| [Mixture-of-Loops Transformer](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/molt/) | 2026-11-25 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.34923) · [Code / project](https://github.com/hustvl/MoLT) |
+| [Distill to Loop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/distill-to-loop/) | 2026-11-24 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.31977) · [Code / project](https://github.com/WinterCCC/Distill-to-Loop) · [Weights](https://huggingface.co/ShimaRinC/Distill-to-Loop) |
+| [Preference Write-Back](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/preference-write-back/) | 2026-11-24 | Core recurrence | [Paper](https://arxiv.org/abs/2611.33468) |
+| [A Fixed-Point View of Recurrent Depth](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/halpern-recurrent-depth/) | 2026-11-23 | Core recurrence | [Paper](https://arxiv.org/abs/2611.31513) · [Code / project](https://github.com/tmpethick/sparrow) |
+| [Loop-PP](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loop-pp/) | 2026-11-23 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.30581) |
+| [SwiftLoop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/swiftloop/) | 2026-11-23 | Adaptive depth | [Paper](https://arxiv.org/abs/2611.31481) |
+| [Loop-Count Schedules](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loop-count-schedules/) | 2026-11-22 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.29704) · [Code / project](https://github.com/kvoyager/gatedloop-transformer) |
+| [When Do Stored Facts Become Available?](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/stored-facts-across-loops/) | 2026-11-21 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.28808) |
+| [Late Entry](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/late-entry/) | 2026-11-18 | Adaptive depth | [Paper](https://arxiv.org/abs/2611.24576) · [Code / project](https://github.com/Xalp/LateComer) |
+| [LoopCache](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopcache/) | 2026-11-18 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.24301) · [Code / project](https://github.com/zZzZ9zZ9/LoopCache) |
+| [InfuseLoop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/infuseloop/) | 2026-11-17 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.22426) |
+| [Recurrent KV Replay](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/recurrent-kv-replay/) | 2026-11-14 | Core recurrence | [Paper](https://arxiv.org/abs/2611.19446) |
+| [Rectified Looped Transformer](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/rectified-looped-transformer/) | 2026-11-12 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.16265) |
+| [Looped CED](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/looped-ced/) | 2026-11-09 | Core recurrence | [Paper](https://arxiv.org/abs/2611.13378) |
+| [LooM (Loop-Invariant Memory)](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loom-loop-invariant-memory/) | 2026-11-04 | Adaptive depth | [Paper](https://arxiv.org/abs/2611.06835) |
+| [Loopback Transformer](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopback-transformer/) | 2026-11-04 | Core recurrence | [Paper](https://arxiv.org/abs/2611.07226) · [Code / project](https://github.com/yancyou/Loopback) |
+| [LoopDuet](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopduet/) | 2026-11-04 | Adaptive depth | [Paper](https://arxiv.org/abs/2611.07211) |
+| [ARLoop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/arloop/) | 2026-11-03 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.05234) · [Code / project](https://github.com/OSU-NLP-Group/ARLoop) · [Weights](https://huggingface.co/osunlp/ARLoop-1.2B) |
+| [Best-of-Depth](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/best-of-depth/) | 2026-11-03 | Core recurrence | [Paper](https://arxiv.org/abs/2611.04663) |
+| [LoopKV](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopkv/) | 2026-11-03 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2611.04137) |
+| [When Does Adaptive Halting Win?](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/adaptive-halting-selection/) | 2026-11-02 | Adaptive depth | [Paper](https://arxiv.org/abs/2611.02333) · [Code / project](https://github.com/lonewolf15116/lookahead-halting) |
+| [Dory1.0-4B](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/dory-4b/) | 2026-11-02 | Core recurrence | [Paper](https://arxiv.org/abs/2611.03998) · [Weights](https://huggingface.co/collections/nvidia/nemotron-labs-dory) |
+| [Solv3R](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/solv3r/) | 2026-11-02 | Core recurrence | [Paper](https://arxiv.org/abs/2611.02857) · [Code / project](https://github.com/ubc-vision/solv3r) · [Weights](https://huggingface.co/jgkwak/solv3r) |
+| [ElTab](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/eltab/) | 2026-10-30 | Adaptive depth | [Paper](https://arxiv.org/abs/2610.41819) · [Code / project](https://anonymous.4open.science/r/ElTab--4684/README.md) |
+| [There Is No Free Loop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/no-free-loop/) | 2026-10-30 | Core recurrence | [Paper](https://arxiv.org/abs/2610.42030) |
+| [UpLoop (Pretraining)](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/uploop-pretraining/) | 2026-10-30 | Core recurrence | [Paper](https://arxiv.org/abs/2610.41720) |
+| [How to Loop Your Transformer](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/how-to-loop-your-transformer/) | 2026-10-29 | Core recurrence | [Paper](https://arxiv.org/abs/2610.40325) |
+| [Backward Windows Across Budgets](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/backpropagation-across-budgets/) | 2026-10-28 | Core recurrence | [Paper](https://arxiv.org/abs/2610.38422) |
+| [CopyLoop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/copyloop/) | 2026-10-28 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2610.38822) · [Code / project](https://github.com/dualverse-ai/copyloop) |
 | [LoopFold](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/loopfold/) | 2026-10-26 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2610.35556) |
 | [StateLoop](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/stateloop/) | 2026-10-26 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2610.35544) |
 | [Cross-Loop Query Handoff](https://interactive-active-ai.github.io/Aha-Looped-Transformer/papers/cross-loop-query-handoff/) | 2026-10-25 | Full-stack recurrence | [Paper](https://arxiv.org/abs/2610.34639) · [Code / project](https://github.com/Muuzzziiy/cql-handoff) |

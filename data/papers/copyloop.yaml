@@ -1,0 +1,19 @@
+id: copyloop
+name: CopyLoop
+title: "CopyLoop: Fast Looped Transformer Decoding via Context Copying and Shallow Screening"
+arxiv: "2610.38822"
+published: 2026-10-28
+authors:
+  - Wenyu Du
+  - Stephen Chung
+group: full
+topics:
+  - efficiency
+summary: Repeated passages in the context supply candidate token sequences. A shallow pass screens those candidates while earlier blocks continue toward full-depth verification.
+diagram: Copy a context suffix → shallow screen → full-depth verification
+depth: Shallow screening with full-depth verification
+kv: See paper
+notes: The authors evaluate six Ouro, Raven and Huginn checkpoints. Longer outputs with reusable text give the scheduler more opportunities.
+code: https://github.com/dualverse-ai/copyloop
+weights: ""
+verified: 2026-12-08

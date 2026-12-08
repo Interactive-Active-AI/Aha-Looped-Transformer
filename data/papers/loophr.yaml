@@ -1,0 +1,24 @@
+id: loophr
+name: LoopHR
+title: "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation"
+arxiv: "2612.09152"
+published: 2026-12-05
+authors:
+  - Chao Liu
+  - Yinhan Zhang
+  - Yi He
+  - Yue Ma
+  - Anyi Rao
+  - Yeying Jin
+group: adaptive
+topics:
+  - multimodal
+  - efficiency
+summary: A low-resolution reference guides the composition of native-resolution windows during high-resolution image sampling. Smooth regions track the reference, while detail-rich windows whose predictions still change receive more recurrent passes.
+diagram: Reference trajectory → assess window detail → allocate shared DiT passes
+depth: Variable loop depth per spatial window during denoising
+kv: See paper
+notes: The sampler uses a frozen Looped-DiT. Its Aesthetic-4K comparisons report local image quality, runtime and memory on high-resolution generation.
+code: https://loophr.github.io/
+weights: ""
+verified: 2026-12-08

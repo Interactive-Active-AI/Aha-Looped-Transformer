@@ -1,0 +1,28 @@
+id: loopmap
+name: LoopMap
+title: Structure-from-Motion by Looping a Feedforward Transformer
+arxiv: "2612.10865"
+published: 2026-12-07
+authors:
+  - Linfei Pan
+  - Samuel Rota Bulò
+  - Nikhil Keetha
+  - Duncan Zauss
+  - Yuchen Zhang
+  - Manuel Lopez-Antequera
+  - Peter Hedman
+  - Peter Kontschieder
+  - Johannes Schönberger
+group: adaptive
+topics:
+  - multimodal
+  - post-training
+  - reasoning
+summary: LoopMap repeatedly applies a pretrained geometry Transformer to its current scene estimate. Image encodings enter again at every pass, giving long chains of overlapping views more opportunities to propagate pose information.
+diagram: Images + current estimate → shared geometry Transformer → corrected scene
+depth: Random depths in training, input-dependent refinement at inference
+kv: See paper
+notes: The VGGT-Ω implementation evaluates cameras and geometry across 23 datasets. The gains grow on hard view graphs and long sequences. The linked checkpoint requires Meta’s access approval.
+code: https://github.com/facebookresearch/loopmap
+weights: https://huggingface.co/facebook/loopmap
+verified: 2026-12-08

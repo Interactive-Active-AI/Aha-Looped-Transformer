@@ -1,0 +1,21 @@
+id: swiftloop
+name: SwiftLoop
+title: "SwiftLoop: Selective Refinement for Adaptive Implicit Reasoning in Looped Transformers"
+arxiv: "2611.31481"
+published: 2026-11-23
+authors:
+  - Tianyi Zhao
+  - Ke Wan
+  - Chen Chen
+group: adaptive
+topics:
+  - efficiency
+  - reasoning
+summary: At each pass a learned policy can freeze individual positions, leaving further refinement to the positions that still benefit. Training labels combine whether an earlier KV remains usable with the effect of freezing on the output.
+diagram: Latent positions → predict which to freeze → update active positions
+depth: Position-wise freezing changes active width and effective depth
+kv: KV reusability supplies one training signal for the freeze policy
+notes: The authors measure runtime as well as answer quality and also apply the policy to prompt prefill.
+code: ""
+weights: ""
+verified: 2026-12-08

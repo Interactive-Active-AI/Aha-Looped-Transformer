@@ -1,0 +1,30 @@
+id: matched-budget-looped-moe
+name: Matched-Budget Looped MoE
+title: "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation"
+arxiv: "2611.34276"
+published: 2026-11-25
+authors:
+  - Shipeng Bai
+  - Jiayu Qin
+  - Hong Liu
+  - Xili Wang
+  - Jianchao Tan
+  - Jiacheng Li
+  - He Zhang
+  - Yifan Lu
+  - Jiaqi Zhang
+  - Kefeng Zhang
+  - Yuchen Xie
+  - Xunliang Cai
+group: core
+topics:
+  - architecture
+  - training
+summary: Gated recurrent updates and a residual across stages improve information flow through a shared MoE core. The study reinvests saved parameters in routed experts and varies the size of the shared core under matched parameter and FLOP budgets.
+diagram: Shared MoE core with gated updates → cross-stage residual
+depth: Best tested single-pass core spans 25–35% of unrolled depth
+kv: The comparisons include MLA and KDA backbones
+notes: After 1T tokens, the 69B MLA and 51B KDA variants gain 1.16 and 2.29 percentage points, respectively, on the four-benchmark mean. Released code covers the reproduction experiments.
+code: https://github.com/lxi01766/Scaling-Looped-MoE-Language-Models-under-Matched-Budgets-Information-Flow-and-Parameter-Allocation
+weights: ""
+verified: 2026-12-08

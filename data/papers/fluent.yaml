@@ -1,0 +1,22 @@
+id: fluent
+name: FLUENT
+title: "Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models"
+arxiv: "2611.33722"
+published: 2026-11-25
+authors:
+  - Minseok seo
+  - Hee-Seon Kim
+  - Changick Kim
+group: adaptive
+topics:
+  - post-training
+  - reasoning
+  - multimodal
+summary: A frozen copy of the original model teaches early and final predictions. An exit gate learns to trade agreement with the current final prediction against the cost of another pass, so practice can reduce the depth used at inference.
+diagram: Frozen final prediction → train early readouts and final anchor → gate
+depth: Learned exit tracks the changing early predictions
+kv: See paper
+notes: The study spans language, Crafter and manipulation. On the physical robot, the reported episode time is averaged over successful episodes.
+code: https://msseok96-cpu.github.io/FLUENT/
+weights: ""
+verified: 2026-12-08

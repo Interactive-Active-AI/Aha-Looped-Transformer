@@ -1,0 +1,23 @@
+id: loopkv
+name: LoopKV
+title: "LoopKV: Loop-Aware KV Cache Compression for Serving Looped Transformers"
+arxiv: "2611.04137"
+published: 2026-11-03
+authors:
+  - Tianle Zhou
+  - Yang Zhang
+  - Tianyu Wu
+  - Zhuohan Wang
+  - William Nixon
+  - Juncheng Yang
+group: full
+topics:
+  - efficiency
+summary: An offline profile estimates damage from quantizing or sharing each loop-layer cache. A fused decoding kernel reads extra value bits only where attention calls for the additional precision.
+diagram: Profile loop × layer → select KV format → decode
+depth: Preserves the evaluated Ouro loop schedule
+kv: Choose 2-bit, 4-bit or final-loop KV reuse per cell
+notes: On Ouro-1.4B and one RTX PRO 6000, the memory-oriented plan stores 35% less KV than KIVI-4, a uniform 4-bit baseline on the same kernel.
+code: ""
+weights: ""
+verified: 2026-12-08

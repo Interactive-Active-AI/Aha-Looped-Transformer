@@ -1,0 +1,27 @@
+id: infuseloop
+name: InfuseLoop
+title: "InfuseLoop: Cross-Trajectory Latent Injection for Scalable Parallel Looped Transformers"
+arxiv: "2611.22426"
+published: 2026-11-17
+authors:
+  - Zhaofeng Sun
+  - Lanxiang Hu
+  - Yu-Yang Qian
+  - Jiaqi Leng
+  - Yuanbo Yang
+  - Chi Zhang
+  - Youyou Lu
+  - Peng Zhao
+  - Hao Zhang
+group: full
+topics:
+  - architecture
+  - efficiency
+summary: A parallel loop can read completed hidden states from other prediction trajectories. Lightweight attention chooses among the causally available states while loop stages keep executing concurrently.
+diagram: Available trajectory states → attention residual → next parallel loop
+depth: Parallel loop stages tested up to eight passes
+kv: Same logical KV footprint as the parallel-loop baseline, plus hidden-state storage
+notes: At eight loops the authors observe lower perplexity than the ordinary parallel model, with a reported 0.3% decoding-time overhead relative to that model.
+code: ""
+weights: ""
+verified: 2026-12-08

@@ -17,6 +17,6 @@ diagram: Current state + scheduled fraction of predicted change → next pass
 depth: Interpolation schedule across recurrent passes
 kv: An interpolated hidden state is carried into the next visit
 notes: The bounded-state result depends on assumptions on the update. The empirical checks measure perplexity, perturbation sensitivity and changes in inference depth.
-code: ""
-weights: ""
+code: "https://github.com/Liusuthu/Rectified-Looped-Transformer"
+weights: "https://huggingface.co/collections/Liusuthu/rectified-looped-transformer-rlt"
 verified: 2026-12-08
